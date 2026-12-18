@@ -1,0 +1,4 @@
+xai_method,images,mean_logit_drop,valid_deletion_tests
+Grad-CAM,5,5.833965873718261,5
+Grad-CAM++,5,5.263415551185608,5
+Integrated Gradients,5,11.395905208587646,5

@@ -1,0 +1,7 @@
+model_a,model_b,matched_test_images,only_a_correct,only_b_correct,p_value,holm_adjusted_p,significant_at_0_05
+resnet50,yolo11n-cls,721,17,35,0.0175332352990849,0.1051994117945094,False
+resnet50,yolov8n-cls,721,16,30,0.0540760318588695,0.2703801592943478,False
+resnet50,vit_b_16,721,19,31,0.1189204525594362,0.4756818102377451,False
+vit_b_16,yolo11n-cls,721,22,28,0.4798876616983278,1.0,False
+yolo11n-cls,yolov8n-cls,721,19,15,0.6075913612730801,1.0,False
+vit_b_16,yolov8n-cls,721,26,28,0.8919231511047488,1.0,False

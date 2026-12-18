@@ -1,0 +1,5 @@
+model,classes_analysed,spearman_correlation
+resnet50,57,0.0353564791064596
+vit_b_16,57,0.3396228016477159
+yolo11n-cls,57,0.2479707548291981
+yolov8n-cls,57,0.0523867982774947

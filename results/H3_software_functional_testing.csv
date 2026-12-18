@@ -1,0 +1,9 @@
+test_id,feature,expected_result,status
+FT01,Streamlit application launches,Application opens in browser,PASS
+FT02,London landmark recognition,Prediction and confidence displayed,PASS
+FT03,European landmark recognition,Prediction and confidence displayed,PASS
+FT04,Non-landmark rejection,Rejection decision displayed,PASS
+FT05,Live XAI generation,Three explanation maps displayed,PASS
+FT06,Conversational tourism assistant,Relevant accessibility response,PASS
+FT07,Model evaluation dashboard,Results and graphs displayed,PASS
+FT08,XAI gallery,Saved explanation images displayed,PASS

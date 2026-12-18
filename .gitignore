@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+*.pt
+*.pth
+*.log
+*.zip
+europe_landmarks/
+london_landmarks/
+negatives_train/
+negatives_unseen/
+processed_data/
+models/
+runs/

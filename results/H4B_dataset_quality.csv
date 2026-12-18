@@ -1,0 +1,3 @@
+stage,image_count,source
+Original dataset,13446,Initial preprocessing manifest
+Training-ready manifest,12362,Final training manifest
