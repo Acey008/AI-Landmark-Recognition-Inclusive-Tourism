@@ -159,4 +159,4 @@ Third-party licences and redistribution terms apply.
 
 Birmingham Newman University
 
-[GitHub Profile](https://github.com/Acey008)
+[GitHub Profile](https://github.com/Acey008) ( https://github.com/Acey008/AI-Landmark-Recognition-Inclusive-Tourism )
