@@ -16,6 +16,21 @@ MSc Dissertation | Birmingham Newman University
 </div>
 
 ---
+## Interactive Streamlit Application
+
+The research prototype integrates landmark recognition,
+Explainable AI, model evaluation and accessible tourism
+information.
+
+### Local Demo
+
+Run `step_9_1_academic_landmark_tourism_app.py` using
+Spyder 6 with the configured machine learning environment.
+
+Local application URL: http://localhost:8504
+
+Note: The application currently runs locally and has not
+been deployed to a public cloud hosting service.
 
 ## Research Overview
 
