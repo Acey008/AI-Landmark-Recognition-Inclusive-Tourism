@@ -1,0 +1,13 @@
+model,lighting_category,test_images,correct_predictions,accuracy,accuracy_percentage
+resnet50,High brightness,21,19,0.9047619047619048,90.48
+resnet50,Low brightness,106,95,0.8962264150943396,89.62
+resnet50,Moderate brightness,231,192,0.8311688311688312,83.12
+vit_b_16,High brightness,21,20,0.9523809523809524,95.24
+vit_b_16,Low brightness,106,99,0.9339622641509434,93.4
+vit_b_16,Moderate brightness,231,199,0.8614718614718615,86.15
+yolo11n-cls,High brightness,21,20,0.9523809523809524,95.24
+yolo11n-cls,Low brightness,106,101,0.9528301886792452,95.28
+yolo11n-cls,Moderate brightness,231,203,0.8787878787878788,87.88
+yolov8n-cls,High brightness,21,20,0.9523809523809524,95.24
+yolov8n-cls,Low brightness,106,97,0.9150943396226416,91.51
+yolov8n-cls,Moderate brightness,231,203,0.8787878787878788,87.88

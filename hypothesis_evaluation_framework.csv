@@ -1,0 +1,9 @@
+hypothesis,research_area,evaluation_method
+H1,Model performance,Classification metrics and paired model comparisons
+H2,Explainable AI,Attribution maps and deletion-based evaluation
+H3,Software system,Functional testing of the Streamlit prototype
+H4A,Lighting conditions,Brightness-group classification performance
+H4B,Dataset quality,Dataset cleaning evidence and methodological limitations
+H4C,Class imbalance,Training frequency and class accuracy correlation
+H4D,Visual similarities,Confusion patterns and qualitative error analysis
+H5,Dataset generalisation and rejection,Dataset-specific metrics and unseen negative rejection

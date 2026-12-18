@@ -1,0 +1,16 @@
+model,audit_id,category,actual_label,evaluation_prediction,explained_prediction,prediction_matches_evaluation,final_label_after_rejection,confidence,xai_method,deletion_logit_drop,ig_completeness_error
+yolo11n-cls,AUDIT_000097,Correct prediction,palace_of_culture_and_science,palace_of_culture_and_science,palace_of_culture_and_science,True,palace_of_culture_and_science,0.3719012141227722,Grad-CAM,7.8448076248168945,
+yolo11n-cls,AUDIT_000097,Correct prediction,palace_of_culture_and_science,palace_of_culture_and_science,palace_of_culture_and_science,True,palace_of_culture_and_science,0.3719012141227722,Grad-CAM++,8.381572723388672,
+yolo11n-cls,AUDIT_000097,Correct prediction,palace_of_culture_and_science,palace_of_culture_and_science,palace_of_culture_and_science,True,palace_of_culture_and_science,0.3719012141227722,Integrated Gradients,7.797077178955078,5.045985460281372
+yolo11n-cls,AUDIT_000037,Correct prediction,casa_mila,casa_mila,casa_mila,True,casa_mila,1.0,Grad-CAM,8.093591690063477,
+yolo11n-cls,AUDIT_000037,Correct prediction,casa_mila,casa_mila,casa_mila,True,casa_mila,1.0,Grad-CAM++,8.293651580810547,
+yolo11n-cls,AUDIT_000037,Correct prediction,casa_mila,casa_mila,casa_mila,True,casa_mila,1.0,Integrated Gradients,17.312546253204346,-1.1189651489257812
+yolo11n-cls,AUDIT_000139,Incorrect prediction,ststephens_cathedral,roman_forum,roman_forum,True,roman_forum,0.2365024387836456,Grad-CAM,3.3690290451049805,
+yolo11n-cls,AUDIT_000139,Incorrect prediction,ststephens_cathedral,roman_forum,roman_forum,True,roman_forum,0.2365024387836456,Grad-CAM++,0.8245002031326294,
+yolo11n-cls,AUDIT_000139,Incorrect prediction,ststephens_cathedral,roman_forum,roman_forum,True,roman_forum,0.2365024387836456,Integrated Gradients,5.171282768249512,1.2440636157989502
+yolo11n-cls,AUDIT_000059,Incorrect prediction,colosseum,pompeii,pompeii,True,pompeii,0.9987567663192748,Grad-CAM,4.748846054077148,
+yolo11n-cls,AUDIT_000059,Incorrect prediction,colosseum,pompeii,pompeii,True,pompeii,0.9987567663192748,Grad-CAM++,5.516293525695801,
+yolo11n-cls,AUDIT_000059,Incorrect prediction,colosseum,pompeii,pompeii,True,pompeii,0.9987567663192748,Integrated Gradients,13.599347591400146,-5.634533882141113
+yolo11n-cls,AUDIT_012977,Unseen non-landmark,non_landmark,buckingham_palace,buckingham_palace,True,buckingham_palace,0.96366685628891,Grad-CAM,5.113554954528809,
+yolo11n-cls,AUDIT_012977,Unseen non-landmark,non_landmark,buckingham_palace,buckingham_palace,True,buckingham_palace,0.96366685628891,Grad-CAM++,3.30105972290039,
+yolo11n-cls,AUDIT_012977,Unseen non-landmark,non_landmark,buckingham_palace,buckingham_palace,True,buckingham_palace,0.96366685628891,Integrated Gradients,13.09927225112915,0.7793707847595215

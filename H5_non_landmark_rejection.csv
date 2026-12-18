@@ -1,0 +1,5 @@
+model,rejection_threshold,known_negative_rejection_rate,known_negative_false_positive_rate,unseen_negative_rejection_rate,unseen_false_positive_rate,landmark_false_rejection_rate
+yolo11n-cls,0.0,1.0,0.0,0.5405405405405406,0.4594594594594594,0.0027932960893854
+yolov8n-cls,0.0,1.0,0.0,0.5,0.5,0.0083798882681564
+resnet50,0.0,1.0,0.0,0.6216216216216216,0.3783783783783784,0.0027932960893854
+vit_b_16,0.0,1.0,0.0,0.4054054054054054,0.5945945945945945,0.0027932960893854

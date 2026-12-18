@@ -1,0 +1,6 @@
+{
+    "model": "yolo11n-cls",
+    "checkpoint_path": "app_data/model/deployment_model.pt",
+    "rejection_threshold": 0.0,
+    "selection_metric": "validation_macro_f1"
+}

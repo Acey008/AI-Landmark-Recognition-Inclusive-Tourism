@@ -1,0 +1,13 @@
+model,dataset,test_images,accuracy
+resnet50,europe_landmarks,156,0.8012820512820513
+resnet50,london_landmarks,202,0.8960396039603961
+resnet50,negatives_train,363,1.0
+vit_b_16,europe_landmarks,156,0.8461538461538461
+vit_b_16,london_landmarks,202,0.9207920792079208
+vit_b_16,negatives_train,363,1.0
+yolo11n-cls,europe_landmarks,156,0.8974358974358975
+yolo11n-cls,london_landmarks,202,0.9108910891089108
+yolo11n-cls,negatives_train,363,1.0
+yolov8n-cls,europe_landmarks,156,0.8589743589743589
+yolov8n-cls,london_landmarks,202,0.9207920792079208
+yolov8n-cls,negatives_train,363,1.0
