@@ -29,9 +29,6 @@ Spyder 6 with the configured machine learning environment.
 
 Local application URL: http://localhost:8504
 
-Note: The application currently runs locally and has not
-been deployed to a public cloud hosting service.
-
 ## Research Overview
 
 This dissertation investigates European landmark recognition using deep learning, Explainable AI and accessible tourism information within an interactive software prototype.
