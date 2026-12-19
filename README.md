@@ -22,12 +22,7 @@ The research prototype integrates landmark recognition,
 Explainable AI, model evaluation and accessible tourism
 information.
 
-### Local Demo
-
-Run `step_9_1_academic_landmark_tourism_app.py` using
-Spyder 6 with the configured machine learning environment.
-
-Local application URL: http://localhost:8504
+Streamlit Application URL: [http://localhost:8504](https://landmark-intelligence-acey008.streamlit.app/) 
 
 ## Research Overview
 
