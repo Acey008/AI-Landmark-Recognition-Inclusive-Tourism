@@ -10,5 +10,5 @@ app_core.EVALUATION = ROOT
 app_core.XAI = ROOT
 app_core.HYPOTHESES = ROOT
 app_core.SAMPLES = ROOT / "samples"
-
+ 
 app_core.app()
